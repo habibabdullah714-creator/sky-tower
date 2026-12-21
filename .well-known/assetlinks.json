@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.habibabdullah.skytower",
+        "sha256_cert_fingerprints": ["C8:5F:FE:2A:FD:A6:F9:20:6B:68:BF:1D:D7:8E:8D:6B:E8:7E:B2:C5:A6:99:CC:B1:9C:1B:F2:88:7B:E2:A7:7B"]
+      }
+    }]
